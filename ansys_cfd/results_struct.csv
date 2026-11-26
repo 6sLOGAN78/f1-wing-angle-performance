@@ -1,0 +1,4 @@
+angle_deg,thickness_mm,downforce_half_N,drag_half_N,tip_deflection_mm,max_deflection_mm,max_von_mises_MPa,safety_factor_600MPa,status
+5,3,413.0,30.2,0.0640,0.1137,2.82,213,done
+15,3,1078.5,172.6,0.1693,0.2283,5.97,100,done
+18,3,1301.2,245.8,0.2062,0.3236,7.17,84,done

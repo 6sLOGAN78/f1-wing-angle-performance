@@ -1,0 +1,7 @@
+track,model,optimum_angle_deg,lap_time_s,best_integer_angle_deg,best_integer_lap_time_s
+balanced,project_formula,5.00,58.8116,5,58.8116
+high_downforce,project_formula,18.00,64.5281,18,64.5277
+low_downforce,project_formula,18.00,68.1504,18,68.1504
+balanced,ansys_cfd,7.00,58.3563,7,58.3563
+high_downforce,ansys_cfd,24.00,63.5665,24,63.5665
+low_downforce,ansys_cfd,23.00,67.4766,23,67.4766

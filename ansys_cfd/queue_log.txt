@@ -1,0 +1,87 @@
+[04:45:09] waiting for 3D 5/15/18 to finish
+[05:03:23] waiting for 3D 5/15/18 to finish
+[05:41:24] starting queue
+[05:46:40] validation 0,-0.00006,0.00580,0.008005,0.000024,2000,5,done
+[05:51:56] validation 5,0.53108,0.00740,0.010338,0.000478,2000,5,done
+[05:57:03] validation 10,1.04164,0.00579,0.016746,0.000543,2000,5,done
+[06:03:01] validation 15,0.70927,1.03672,0.200952,0.248201,2000,6,done
+[06:08:10] speed 150,5,0.72470,0.00614,0.013484,0.000250,2000,5,done
+[06:13:26] speed 200,5,0.72995,0.00573,0.012971,0.000179,2000,5,done
+[06:18:18] speed 250,5,0.73367,0.00053,0.012594,0.000062,2000,5,done
+[06:23:18] speed 350,5,0.73898,0.00570,0.012078,0.000186,2000,5,done
+[06:28:18] speed 150,15,1.56715,0.00760,0.038340,0.001074,2000,5,done
+[06:33:18] speed 200,15,1.58819,0.00792,0.036883,0.001050,2000,5,done
+[06:38:27] speed 250,15,1.60320,0.00782,0.035876,0.001066,2000,5,done
+[06:43:43] speed 350,15,1.62496,0.00751,0.034477,0.001053,2000,5,done
+[06:56:02] transient 19,1.55769,1.44629,1.61081,0.088133,0.070181,0.120354,1301,12,done
+[07:07:17] transient 22,1.39663,1.20312,1.58653,0.231949,0.186796,0.278140,1301,11,done
+[07:07:17] starting 3D extra angles
+[07:07:27] 3D cells 702000  nodes 721977  faces 2125860
+[07:07:27] 3D min 2D areas O 3.54e-09 H 6.35e-08 tri 4.87e-09  radial growth 1.230
+[07:07:28] 3D {'interior-1': 2085900, 'wing': 5760, 'inlet': 5400, 'outlet': 5400, 'symmetry': 11520, 'farside': 11880}
+[07:40:34] 3D w3d_0,0,600,0.08337,0.00000,0.011993,0.000000,268.3668518066406,done
+[07:40:38] 3D cells 702000  nodes 721977  faces 2125860
+[07:40:38] 3D min 2D areas O 3.54e-09 H 6.35e-08 tri 4.87e-09  radial growth 1.230
+[07:40:38] 3D {'interior-1': 2085900, 'wing': 5760, 'inlet': 5400, 'outlet': 5400, 'symmetry': 11520, 'farside': 11880}
+[08:19:25] 3D w3d_10,10,600,0.48432,0.00000,0.062165,0.000000,284.6065368652344,done
+[08:19:29] 3D cells 702000  nodes 721977  faces 2125860
+[08:19:29] 3D min 2D areas O 3.54e-09 H 6.35e-08 tri 4.87e-09  radial growth 1.230
+[08:19:29] 3D {'interior-1': 2085900, 'wing': 5760, 'inlet': 5340, 'outlet': 5460, 'symmetry': 11520, 'farside': 11880}
+[08:52:31] 3D w3d_17,17,600,0.79508,0.00011,0.150515,0.000015,331.0450439453125,done
+[08:52:36] 3D cells 702000  nodes 721977  faces 2125860
+[08:52:36] 3D min 2D areas O 3.54e-09 H 6.35e-08 tri 4.87e-09  radial growth 1.230
+[08:52:36] 3D {'interior-1': 2085900, 'wing': 5760, 'inlet': 5400, 'outlet': 5400, 'symmetry': 11520, 'farside': 11880}
+[09:27:28] 3D w3d_20,20,600,0.94074,0.00000,0.204566,0.000000,350.0070495605469,done
+[09:27:33] 3D cells 702000  nodes 721977  faces 2125860
+[09:27:33] 3D min 2D areas O 3.54e-09 H 6.35e-08 tri 4.87e-09  radial growth 1.230
+[09:27:33] 3D {'interior-1': 2085900, 'wing': 5760, 'inlet': 5340, 'outlet': 5460, 'symmetry': 11520, 'farside': 11880}
+[10:07:09] 3D w3d_25,25,600,1.16052,0.00013,0.313158,0.000041,378.275390625,done
+[10:07:13] 3D cells 702000  nodes 721977  faces 2125860
+[10:07:13] 3D min 2D areas O 3.54e-09 H 6.35e-08 tri 4.87e-09  radial growth 1.230
+[10:07:13] 3D {'interior-1': 2085900, 'wing': 5760, 'inlet': 5400, 'outlet': 5400, 'symmetry': 11520, 'farside': 11880}
+[10:49:40] 3D w3d_30,30,600,0.79952,0.32358,0.426946,0.161032,343.1497192382812,done
+[10:49:40] 3D 3D_DONE after 222 min
+[10:49:40] QUEUE_DONE
+[10:50:59] queue2 starting (DRS, endplates)
+[10:51:08] drs mesh closed_g10: cells 117910 (quads 32264)  walls main 518 flap 518  inlet 30 outlet 30
+[10:51:08] drs mesh closed_g10: min main-TE-to-flap distance 10.0 mm
+[11:31:24] drs closed_g10,5,30,10,,,,,,40,timeout+BADMESH
+[11:31:31] drs mesh closed_g15: cells 117572 (quads 32406)  walls main 518 flap 518  inlet 30 outlet 30
+[11:31:31] drs mesh closed_g15: min main-TE-to-flap distance 15.0 mm
+[12:11:47] drs closed_g15,5,30,15,,,,,,40,timeout+BADMESH
+[12:11:54] drs mesh closed_g25: cells 119504 (quads 32476)  walls main 518 flap 518  inlet 30 outlet 30
+[12:11:54] drs mesh closed_g25: min main-TE-to-flap distance 25.0 mm
+[12:52:12] drs closed_g25,5,30,25,,,,,,40,timeout+BADMESH
+[12:52:21] drs mesh open_g85: cells 119268 (quads 32476)  walls main 518 flap 518  inlet 30 outlet 30
+[12:52:21] drs mesh open_g85: min main-TE-to-flap distance 85.0 mm
+[13:06:43] queue2 starting (DRS, endplates)
+[13:06:50] drs mesh closed_g10: cells 117928 (quads 32264)  walls main 518 flap 518  inlet 30 outlet 30
+[13:06:50] drs mesh closed_g10: min main-TE-to-flap distance 10.0 mm
+[13:19:53] drs closed_g10,5,30,10,1.86952,1.65491,0.257261,0.288039,2500,13,done
+[13:20:00] drs mesh closed_g15: cells 116770 (quads 32406)  walls main 518 flap 518  inlet 30 outlet 30
+[13:20:00] drs mesh closed_g15: min main-TE-to-flap distance 15.0 mm
+[13:32:47] drs closed_g15,5,30,15,1.97634,1.60831,0.255881,0.324757,2500,13,done
+[13:32:53] drs mesh closed_g25: cells 119504 (quads 32476)  walls main 518 flap 518  inlet 30 outlet 30
+[13:32:53] drs mesh closed_g25: min main-TE-to-flap distance 25.0 mm
+[13:44:12] drs closed_g25,5,30,25,2.41224,0.00047,0.075429,0.000032,2500,11,done
+[13:44:18] drs mesh open_g85: cells 119268 (quads 32476)  walls main 518 flap 518  inlet 30 outlet 30
+[13:44:18] drs mesh open_g85: min main-TE-to-flap distance 85.0 mm
+[13:56:17] drs open_g85,5,10,85,1.42203,0.00000,0.026767,0.000000,2500,12,done
+[13:56:17] starting 3D endplate cases
+[13:56:24] 3D-endplate cells 702000  nodes 721977  faces 2125860
+[13:56:24] 3D-endplate min 2D areas O 3.54e-09 H 6.35e-08 tri 4.87e-09  radial growth 1.230
+[13:56:24] 3D-endplate {'interior-1': 2078336, 'endplate': 7564, 'wing': 5760, 'inlet': 5340, 'outlet': 5460, 'symmetry': 11520, 'farside': 11880}
+[14:39:21] 3D-endplate w3d_ep_5,5,600,0.41349,0.00218,0.040887,0.000210,212.0340881347656,done
+[14:39:26] 3D-endplate cells 702000  nodes 721977  faces 2125860
+[14:39:26] 3D-endplate min 2D areas O 3.54e-09 H 6.35e-08 tri 4.87e-09  radial growth 1.230
+[14:39:26] 3D-endplate {'interior-1': 2078336, 'endplate': 7564, 'wing': 5760, 'inlet': 5340, 'outlet': 5460, 'symmetry': 11520, 'farside': 11880}
+[15:08:06] 3D-endplate w3d_ep_15,15,600,1.00696,0.00402,0.137905,0.000789,212.2678833007812,done
+[15:08:06] 3D-endplate 3D_DONE after 72 min
+[15:08:06] QUEUE2_DONE
+[15:08:44] retry_15 starting (angle ramp)
+[15:16:17] validation retry 15,0.70115,1.06397,0.197396,0.247846,2861,8,done
+[15:21:29] mesh retry m_coarse_15,15,28000,2877,,0.00000,0.206610,0.264007,2.154720783233643,308,done
+[15:21:29] RETRY_DONE
+[16:09:30] retry_15 starting (angle ramp)
+[16:19:20] validation fine 15_fine,1.46197,0.00594,0.030047,0.001158,2747,10,done
+[16:19:20] RETRY_FINE_DONE

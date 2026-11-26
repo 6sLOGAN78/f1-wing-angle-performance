@@ -1,0 +1,3 @@
+angle_deg,cl_down_mean,cl_down_min,cl_down_max,cd_mean,cd_min,cd_max,time_steps,minutes,status
+19,1.55769,1.44629,1.61081,0.088133,0.070181,0.120354,1301,12,done
+22,1.39663,1.20312,1.58653,0.231949,0.186796,0.278140,1301,11,done

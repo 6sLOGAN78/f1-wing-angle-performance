@@ -1,0 +1,3 @@
+mesh,cells,cl,cl_spread,cd,cd_spread,iterations,minutes,status
+medium_400x140,56000,0.70115,1.06397,0.197396,0.247846,2861,8,done
+"fine_560x200",112000,1.46197,0.00594,0.030047,0.001158,2747,10,done

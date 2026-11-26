@@ -1,0 +1,5 @@
+case,alpha_deg,flap_deg,gap_mm,cl_down,cl_spread,cd,cd_spread,iterations,minutes,status
+closed_g10,5,30,10,1.86952,1.65491,0.257261,0.288039,2500,13,done
+closed_g15,5,30,15,1.97634,1.60831,0.255881,0.324757,2500,13,done
+closed_g25,5,30,25,2.41224,0.00047,0.075429,0.000032,2500,11,done
+open_g85,5,10,85,1.42203,0.00000,0.026767,0.000000,2500,12,done

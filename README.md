@@ -9,6 +9,8 @@ This project provides a comprehensive, reproducible engineering study that quant
 
 The codebase features a tested Python reference engine paired with an independent MATLAB R2022b+ parity package and an automated Simulink demonstration builder. All findings, figures, reports, and presentation slides are deterministically derived from a versioned execution manifest and SHA-256 artifact bundle.
 
+> **New: ANSYS CFD and structural add-on.** Fluent 2D/3D wing simulations, NACA 0012 validation, endplates, DRS slot gap, MAPDL wing bending, lap times with the CFD wing, and two flow videos. See [`HANDOFF.md`](HANDOFF.md) and [`ansys_cfd/analysis.md`](ansys_cfd/analysis.md).
+
 ---
 
 ## Headline Findings
